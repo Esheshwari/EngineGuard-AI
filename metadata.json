@@ -1,0 +1,6 @@
+{
+  "name": "EngineGuard AI",
+  "description": "Intelligent Engine Condition Monitoring and Predictive Maintenance System for turbofan propulsion telemetry, anomaly detection, and Remaining Useful Life analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,11 +1,54 @@
-<div align="center">
+# EngineGuard AI
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+## Technology Stack
 
-  <h1>Built with AI Studio</h2>
+### Frontend
+- **React 19**
+- **TypeScript**
+- **Tailwind CSS**
+- **Recharts**
+- **jsPDF**
+- **Lucide React**
+- **Vite**
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+### Backend
+- **Python 3.11**
+- **FastAPI**
+- **Pydantic**
+- **SQLAlchemy ORM**
+- **Alembic**
+- **Uvicorn**
+- **Node.js / Express** (integrated runtime server)
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+### Database
+- **PostgreSQL** (`DATABASE_URL` with connection pooling and SSL)
+- **SQLite** (embedded local persistence fallback)
 
-</div>
+### Machine Learning & Data Science
+- **Pandas**
+- **NumPy**
+- **Scikit-learn** (Random Forest, Gradient Boosting, Isolation Forest, StandardScaler)
+- **SciPy**
+- **Matplotlib**
+- **Joblib**
+
+### Engineering & Signal Analysis
+- **MATLAB** (`matlab/` analysis scripts)
+
+### Testing, Containerization & Cloud Deployment
+- **Pytest** & **HTTPX**
+- **Docker**
+- **Google Cloud Run**
+
+## Repository Layout
+
+```text
+engineguard-ai/
+├── src/                # React + TypeScript + Tailwind frontend
+├── server/             # Integrated TypeScript API & ML runtime
+├── backend/            # Python FastAPI + SQLAlchemy + Alembic + Scikit-learn
+├── matlab/             # Standalone MATLAB engineering analysis scripts
+├── docs/               # Architecture, API, and deployment documentation
+├── Dockerfile          # Web runtime container
+└── .env.example        # Environment configuration template
+```
