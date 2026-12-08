@@ -1,5 +1,10 @@
 # EngineGuard AI
 
+- Developing an engine condition monitoring and predictive maintenance platform using NASA C-MAPSS turbofan degradation data to analyze sensor behaviour and identify potential equipment failures.
+- Implementing time-series preprocessing, feature engineering, anomaly detection, and Remaining Useful Life (RUL) prediction using Python and Scikit-learn.
+- Building MATLAB scripts for sensor analysis, degradation trends, and automated analytical reporting, with PostgreSQL for storing sensor readings, predictions, and anomaly events.
+
+  
 ## Technology Stack
 
 ### Frontend
